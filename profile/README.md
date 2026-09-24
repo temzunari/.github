@@ -1,6 +1,6 @@
-# Omukorima
+# Temzunari
 
-Omukorima is a toy programming language project created for personal learning and experimentation. It is not intended for production use.
+Temzunari (/te.mɯ.zɯ.na.ɾi/) is a toy programming language project created for personal learning and experimentation. It is not intended for production use.
 
 ## Disclaimer
 
