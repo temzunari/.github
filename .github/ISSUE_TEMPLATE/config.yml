@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribution Policy (External Contributions Not Accepted)
+    url: https://github.com/temzunari/.github/blob/main/CONTRIBUTING.md
+    about: Temzunari is a personal hobby project and does not accept external issues or pull requests.
+  - name: Security Policy
+    url: https://github.com/temzunari/.github/blob/main/SECURITY.md
+    about: For critical security issues (such as credential exposure or supply-chain issues), see the security policy.

@@ -1,0 +1,8 @@
+# Secrets & local environment overrides
+.env
+.env.*
+*.pem
+*.key
+
+# OS / Editor junk
+.DS_Store
